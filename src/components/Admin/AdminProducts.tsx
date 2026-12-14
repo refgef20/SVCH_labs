@@ -29,6 +29,14 @@ const AdminProducts = () => {
     formState: { errors },
   } = useForm<ProductsAdd>({
     resolver: zodResolver(productAdd),
+    defaultValues: {
+      name: "",
+      description: "",
+      category: "Styling tools",
+      photo: "",
+      rating: 0,
+      price: 0,
+    },
   });
   const [step, setStep] = useState(1);
   const token = useSelector((state: RootState) => state.user.accessToken);

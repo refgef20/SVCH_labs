@@ -92,8 +92,6 @@ const DescFavor = () => {
       alert("Запись успешно отправлена!");
       setActive(false);
     } catch (error: any) {
-      // console.error(error);
-      // alert("Не удалось отправить запись");
       if (error.response && error.response.data) {
         console.error("Ошибка бека", error);
         if (error.status == 422) {
